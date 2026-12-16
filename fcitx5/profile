@@ -1,0 +1,29 @@
+[Groups/0]
+Name=English
+Default Layout=gb
+DefaultIM=keyboard-gb
+
+[Groups/0/Items/0]
+Name=keyboard-gb
+
+[Groups/1]
+Name=Ukrainian
+Default Layout=gb
+DefaultIM=keyboard-ua
+
+[Groups/1/Items/0]
+Name=keyboard-ua
+
+[Groups/2]
+Name=Japanese
+Default Layout=gb
+DefaultIM=mozc
+
+[Groups/2/Items/0]
+Name=mozc
+
+[GroupOrder]
+0=English
+1=Japanese
+2=Ukrainian
+

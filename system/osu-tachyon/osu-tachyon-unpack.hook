@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = osu-lazer-tachyon-bin
+
+[Action]
+Description = Unpacking osu!lazer Tachyon AppImage to /opt/osu-tachyon...
+When = PostTransaction
+Exec = /usr/local/bin/osu-tachyon-unpack
